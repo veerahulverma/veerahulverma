@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148" width="400" height="148" role="img" aria-label="Steward. Self-hosted admin platform for SaaS: customers, plans, billing and support. TypeScript, React, PostgreSQL.">
+<rect x=".5" y=".5" width="399" height="147" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<rect x="20" y="20" width="44" height="44" rx="10" fill="#2a2350"/>
+<g transform="translate(30 30)" fill="none" stroke="#8e95ff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="80" y="38" font-size="17" font-weight="600" fill="#f0f6fc">Steward</text>
+<text x="80" y="65" font-size="14.500" fill="#9198a1">Self-hosted admin platform for SaaS:</text>
+<text x="80" y="86" font-size="14.500" fill="#9198a1">customers, plans, billing and support</text>
+<text x="80" y="122" font-size="13" font-weight="600" fill="#8e95ff">TypeScript, React, PostgreSQL</text>
+</g>
+</svg>

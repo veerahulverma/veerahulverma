@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148" width="400" height="148" role="img" aria-label="RankForge. SEO platform built module by module, starting with keyword research. Next.js, PostgreSQL, in development.">
+<rect x=".5" y=".5" width="399" height="147" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="20" y="20" width="44" height="44" rx="10" fill="#e4defa"/>
+<g transform="translate(30 30)" fill="none" stroke="#6a4bd0" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V13M10 20V9M16 20v-5"/><path d="M4 8l6-5 5 4 6-4"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="80" y="38" font-size="17" font-weight="600" fill="#1f2328">RankForge</text>
+<text x="80" y="65" font-size="14.500" fill="#59636e">SEO platform built module by module,</text>
+<text x="80" y="86" font-size="14.500" fill="#59636e">starting with keyword research</text>
+<text x="80" y="122" font-size="13" font-weight="600" fill="#6a4bd0">Next.js, PostgreSQL, in development</text>
+</g>
+</svg>

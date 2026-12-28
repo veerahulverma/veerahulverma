@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Rahul Verma. Desktop apps, server tools and SaaS platforms.">
+<rect x="1" y="1" width="1278" height="298" rx="20" fill="#17132b" stroke="#322a5a" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="64" y="150" font-size="80" font-weight="700" letter-spacing="-2" fill="#f3f0ff">Rahul Verma</text>
+<text x="67" y="206" font-size="30" fill="#b3abd1">Desktop apps, server tools and SaaS platforms</text>
+</g>
+<g>
+<rect x="770" y="58" width="236" height="184" rx="14" fill="#1f1a3a" stroke="#5a4da0" stroke-width="2"/>
+<path d="M770 90h236" stroke="#5a4da0" stroke-width="2"/>
+<circle cx="790" cy="74" r="4.5" fill="#5a4da0"/><circle cx="806" cy="74" r="4.5" fill="#5a4da0"/><circle cx="822" cy="74" r="4.5" fill="#5a4da0"/>
+<path d="M842 126h34a12 12 0 0 1 12 12v14a12 12 0 0 0 12 12h28M842 204h34a12 12 0 0 0 12-12v-16a12 12 0 0 1 12-12" fill="none" stroke="#8e95ff" stroke-width="3"/>
+<rect x="794" y="110" width="50" height="32" rx="8" fill="#8e95ff"/>
+<rect x="794" y="188" width="50" height="32" rx="8" fill="#2a2350" stroke="#8e95ff" stroke-width="2"/>
+<rect x="926" y="146" width="54" height="36" rx="8" fill="#f5743b"/>
+<path d="M980 164h50a10 10 0 0 0 10-10v-48a10 10 0 0 1 10-10h14" fill="none" stroke="#8e95ff" stroke-width="3"/>
+<rect x="1064" y="74" width="152" height="44" rx="8" fill="#1f1a3a" stroke="#5a4da0" stroke-width="2"/><circle cx="1084" cy="96" r="5" fill="#f5743b"/><rect x="1140" y="87" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1156" y="87" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1172" y="87" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1188" y="87" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1064" y="128" width="152" height="44" rx="8" fill="#1f1a3a" stroke="#5a4da0" stroke-width="2"/><circle cx="1084" cy="150" r="5" fill="#8e95ff"/><rect x="1140" y="141" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1156" y="141" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1172" y="141" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1188" y="141" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1064" y="182" width="152" height="44" rx="8" fill="#1f1a3a" stroke="#5a4da0" stroke-width="2"/><circle cx="1084" cy="204" r="5" fill="#8e95ff"/><rect x="1140" y="195" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1156" y="195" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1172" y="195" width="6" height="18" rx="3" fill="#5a4da0"/><rect x="1188" y="195" width="6" height="18" rx="3" fill="#5a4da0"/>
+</g>
+</svg>
