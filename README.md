@@ -35,4 +35,4 @@ There is also [Puppeteer Orbit](https://www.npmjs.com/package/puppeteer-orbit), 
 
 ## Get in touch
 
-Reach me through [veehosty.com](https://veehosty.com), or open an issue on any of the projects above.
+My website is [irahul.net](https://irahul.net). Reach me through [veehosty.com](https://veehosty.com), or open an issue on any of the projects above.
